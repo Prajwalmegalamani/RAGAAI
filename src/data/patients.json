@@ -1,0 +1,1377 @@
+[
+  {
+    "id": "P001",
+    "firstName": "Sarah",
+    "lastName": "Johnson",
+    "age": 34,
+    "gender": "Female",
+    "email": "sarah.johnson@email.com",
+    "phone": "+1 (555) 123-4567",
+    "status": "critical",
+    "condition": "Acute Pneumonia",
+    "doctor": "Dr. Michael Chen",
+    "department": "Pulmonology",
+    "admissionDate": "2026-03-15",
+    "lastVisit": "2026-03-24",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "110", "unit": "bpm", "trend": "up" },
+      {
+        "label": "Blood Pressure",
+        "value": "145/92",
+        "unit": "mmHg",
+        "trend": "up"
+      },
+      { "label": "Temperature", "value": "39.2", "unit": "°C", "trend": "up" },
+      { "label": "Oxygen Sat.", "value": "91", "unit": "%", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-15",
+        "description": "Admitted with acute pneumonia, started IV antibiotics",
+        "doctor": "Dr. Michael Chen",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-17",
+        "description": "Chest X-ray shows bilateral infiltrates",
+        "doctor": "Dr. Michael Chen",
+        "type": "lab"
+      },
+      {
+        "date": "2026-03-20",
+        "description": "Switched to broad-spectrum antibiotics",
+        "doctor": "Dr. Michael Chen",
+        "type": "medication"
+      }
+    ]
+  },
+  {
+    "id": "P002",
+    "firstName": "James",
+    "lastName": "Williams",
+    "age": 58,
+    "gender": "Male",
+    "email": "james.williams@email.com",
+    "phone": "+1 (555) 234-5678",
+    "status": "stable",
+    "condition": "Type 2 Diabetes Management",
+    "doctor": "Dr. Emily Rodriguez",
+    "department": "Endocrinology",
+    "admissionDate": "2026-02-20",
+    "lastVisit": "2026-03-22",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "72",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "128/82",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Sugar",
+        "value": "142",
+        "unit": "mg/dL",
+        "trend": "down"
+      },
+      { "label": "HbA1c", "value": "7.1", "unit": "%", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-20",
+        "description": "Routine diabetes check-up, adjusted insulin dosage",
+        "doctor": "Dr. Emily Rodriguez",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-05",
+        "description": "Lab work: HbA1c improved from 7.8 to 7.1",
+        "doctor": "Dr. Emily Rodriguez",
+        "type": "lab"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Follow-up: glucose levels stabilizing",
+        "doctor": "Dr. Emily Rodriguez",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P003",
+    "firstName": "Maria",
+    "lastName": "Garcia",
+    "age": 45,
+    "gender": "Female",
+    "email": "maria.garcia@email.com",
+    "phone": "+1 (555) 345-6789",
+    "status": "recovering",
+    "condition": "Post-Surgical Recovery (Knee Replacement)",
+    "doctor": "Dr. David Park",
+    "department": "Orthopedics",
+    "admissionDate": "2026-03-10",
+    "lastVisit": "2026-03-23",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "78",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "122/78",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      {
+        "label": "Temperature",
+        "value": "37.0",
+        "unit": "°C",
+        "trend": "stable"
+      },
+      { "label": "Pain Level", "value": "4", "unit": "/10", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-10",
+        "description": "Right knee total replacement surgery completed",
+        "doctor": "Dr. David Park",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-12",
+        "description": "Started physical therapy rehabilitation",
+        "doctor": "Dr. David Park",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-23",
+        "description": "Good progress, range of motion improving",
+        "doctor": "Dr. David Park",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P004",
+    "firstName": "Robert",
+    "lastName": "Brown",
+    "age": 67,
+    "gender": "Male",
+    "email": "robert.brown@email.com",
+    "phone": "+1 (555) 456-7890",
+    "status": "critical",
+    "condition": "Congestive Heart Failure",
+    "doctor": "Dr. Lisa Wang",
+    "department": "Cardiology",
+    "admissionDate": "2026-03-18",
+    "lastVisit": "2026-03-24",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "98", "unit": "bpm", "trend": "up" },
+      {
+        "label": "Blood Pressure",
+        "value": "160/100",
+        "unit": "mmHg",
+        "trend": "up"
+      },
+      { "label": "Oxygen Sat.", "value": "88", "unit": "%", "trend": "down" },
+      { "label": "Weight", "value": "92", "unit": "kg", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-18",
+        "description": "Emergency admission with acute decompensated heart failure",
+        "doctor": "Dr. Lisa Wang",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-19",
+        "description": "Started IV diuretics and vasodilators",
+        "doctor": "Dr. Lisa Wang",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Echocardiogram: EF 30%, moderate mitral regurgitation",
+        "doctor": "Dr. Lisa Wang",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P005",
+    "firstName": "Emily",
+    "lastName": "Davis",
+    "age": 28,
+    "gender": "Female",
+    "email": "emily.davis@email.com",
+    "phone": "+1 (555) 567-8901",
+    "status": "stable",
+    "condition": "Anxiety Disorder",
+    "doctor": "Dr. Sarah Kim",
+    "department": "Psychiatry",
+    "admissionDate": "2026-01-15",
+    "lastVisit": "2026-03-20",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "82",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "118/74",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      { "label": "Sleep Quality", "value": "7", "unit": "/10", "trend": "up" },
+      { "label": "Stress Score", "value": "4", "unit": "/10", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-01-15",
+        "description": "Initial consultation, diagnosed GAD",
+        "doctor": "Dr. Sarah Kim",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-10",
+        "description": "Started CBT sessions, prescribed low-dose SSRI",
+        "doctor": "Dr. Sarah Kim",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-20",
+        "description": "Significant improvement, continuing treatment plan",
+        "doctor": "Dr. Sarah Kim",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P006",
+    "firstName": "Michael",
+    "lastName": "Thompson",
+    "age": 52,
+    "gender": "Male",
+    "email": "michael.thompson@email.com",
+    "phone": "+1 (555) 678-9012",
+    "status": "recovering",
+    "condition": "Appendectomy Recovery",
+    "doctor": "Dr. Rachel Adams",
+    "department": "General Surgery",
+    "admissionDate": "2026-03-19",
+    "lastVisit": "2026-03-23",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "74",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "130/84",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      {
+        "label": "Temperature",
+        "value": "37.2",
+        "unit": "°C",
+        "trend": "down"
+      },
+      { "label": "WBC Count", "value": "9.2", "unit": "K/µL", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-19",
+        "description": "Emergency laparoscopic appendectomy",
+        "doctor": "Dr. Rachel Adams",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-20",
+        "description": "Post-op recovery, started oral antibiotics",
+        "doctor": "Dr. Rachel Adams",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-23",
+        "description": "Healing well, discharge planned in 2 days",
+        "doctor": "Dr. Rachel Adams",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P007",
+    "firstName": "Linda",
+    "lastName": "Martinez",
+    "age": 41,
+    "gender": "Female",
+    "email": "linda.martinez@email.com",
+    "phone": "+1 (555) 789-0123",
+    "status": "stable",
+    "condition": "Migraine Management",
+    "doctor": "Dr. Alan Foster",
+    "department": "Neurology",
+    "admissionDate": "2026-02-01",
+    "lastVisit": "2026-03-18",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "70",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "115/72",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      {
+        "label": "Pain Frequency",
+        "value": "3",
+        "unit": "episodes/wk",
+        "trend": "down"
+      },
+      { "label": "Pain Level", "value": "5", "unit": "/10", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-01",
+        "description": "Chronic migraine evaluation, MRI ordered",
+        "doctor": "Dr. Alan Foster",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-15",
+        "description": "MRI normal, started preventive medication",
+        "doctor": "Dr. Alan Foster",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-18",
+        "description": "Migraine frequency reduced, continuing medication",
+        "doctor": "Dr. Alan Foster",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P008",
+    "firstName": "David",
+    "lastName": "Anderson",
+    "age": 73,
+    "gender": "Male",
+    "email": "david.anderson@email.com",
+    "phone": "+1 (555) 890-1234",
+    "status": "discharged",
+    "condition": "Hip Fracture Repair",
+    "doctor": "Dr. David Park",
+    "department": "Orthopedics",
+    "admissionDate": "2026-02-28",
+    "lastVisit": "2026-03-14",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "68",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "134/80",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      { "label": "Mobility", "value": "6", "unit": "/10", "trend": "up" },
+      { "label": "Pain Level", "value": "2", "unit": "/10", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-28",
+        "description": "Left hip fracture repair surgery",
+        "doctor": "Dr. David Park",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-05",
+        "description": "Started assisted walking rehabilitation",
+        "doctor": "Dr. David Park",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-14",
+        "description": "Discharged with home care instructions",
+        "doctor": "Dr. David Park",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P009",
+    "firstName": "Jennifer",
+    "lastName": "Lee",
+    "age": 39,
+    "gender": "Female",
+    "email": "jennifer.lee@email.com",
+    "phone": "+1 (555) 901-2345",
+    "status": "stable",
+    "condition": "Asthma Management",
+    "doctor": "Dr. Michael Chen",
+    "department": "Pulmonology",
+    "admissionDate": "2026-01-20",
+    "lastVisit": "2026-03-21",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "76",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "120/78",
+        "unit": "mmHg",
+        "trend": "stable"
+      },
+      { "label": "Oxygen Sat.", "value": "97", "unit": "%", "trend": "stable" },
+      { "label": "Peak Flow", "value": "410", "unit": "L/min", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-01-20",
+        "description": "Asthma exacerbation, updated action plan",
+        "doctor": "Dr. Michael Chen",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-18",
+        "description": "Spirometry test: FEV1 improved to 85%",
+        "doctor": "Dr. Michael Chen",
+        "type": "lab"
+      },
+      {
+        "date": "2026-03-21",
+        "description": "Well-controlled, reduced inhaler dosage",
+        "doctor": "Dr. Michael Chen",
+        "type": "medication"
+      }
+    ]
+  },
+  {
+    "id": "P010",
+    "firstName": "William",
+    "lastName": "Taylor",
+    "age": 61,
+    "gender": "Male",
+    "email": "william.taylor@email.com",
+    "phone": "+1 (555) 012-3456",
+    "status": "recovering",
+    "condition": "Stroke Rehabilitation",
+    "doctor": "Dr. Alan Foster",
+    "department": "Neurology",
+    "admissionDate": "2026-03-01",
+    "lastVisit": "2026-03-24",
+    "avatar": null,
+    "vitals": [
+      {
+        "label": "Heart Rate",
+        "value": "80",
+        "unit": "bpm",
+        "trend": "stable"
+      },
+      {
+        "label": "Blood Pressure",
+        "value": "140/88",
+        "unit": "mmHg",
+        "trend": "down"
+      },
+      {
+        "label": "Temperature",
+        "value": "36.8",
+        "unit": "°C",
+        "trend": "stable"
+      },
+      { "label": "Motor Score", "value": "6", "unit": "/10", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-01",
+        "description": "Ischemic stroke, thrombolysis administered",
+        "doctor": "Dr. Alan Foster",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-05",
+        "description": "Started intensive neuro-rehabilitation",
+        "doctor": "Dr. Alan Foster",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-24",
+        "description": "Motor function improving, speech therapy ongoing",
+        "doctor": "Dr. Alan Foster",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P011",
+    "firstName": "Aisha",
+    "lastName": "Okafor",
+    "age": 29,
+    "gender": "Female",
+    "email": "aisha.okafor@email.com",
+    "phone": "+1 (555) 113-2244",
+    "status": "stable",
+    "condition": "Systemic Lupus Erythematosus",
+    "doctor": "Dr. Priya Sharma",
+    "department": "Rheumatology",
+    "admissionDate": "2026-02-10",
+    "lastVisit": "2026-03-20",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "78", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "118/76", "unit": "mmHg", "trend": "stable" },
+      { "label": "ESR", "value": "28", "unit": "mm/hr", "trend": "down" },
+      { "label": "CRP", "value": "1.2", "unit": "mg/dL", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-10",
+        "description": "SLE flare evaluation, ANA and dsDNA positive",
+        "doctor": "Dr. Priya Sharma",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-25",
+        "description": "Started hydroxychloroquine and low-dose prednisone",
+        "doctor": "Dr. Priya Sharma",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-20",
+        "description": "Inflammatory markers improving, joint pain reduced",
+        "doctor": "Dr. Priya Sharma",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P012",
+    "firstName": "Hiroshi",
+    "lastName": "Tanaka",
+    "age": 71,
+    "gender": "Male",
+    "email": "hiroshi.tanaka@email.com",
+    "phone": "+1 (555) 224-3355",
+    "status": "critical",
+    "condition": "Stage III Non-Small Cell Lung Cancer",
+    "doctor": "Dr. Natasha Volkov",
+    "department": "Oncology",
+    "admissionDate": "2026-03-05",
+    "lastVisit": "2026-03-24",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "92", "unit": "bpm", "trend": "up" },
+      { "label": "Blood Pressure", "value": "108/68", "unit": "mmHg", "trend": "down" },
+      { "label": "Oxygen Sat.", "value": "90", "unit": "%", "trend": "down" },
+      { "label": "Weight", "value": "62", "unit": "kg", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-05",
+        "description": "Diagnosed stage IIIA NSCLC via CT-guided biopsy",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-12",
+        "description": "Started carboplatin/paclitaxel chemotherapy cycle 1",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-24",
+        "description": "PET scan shows partial response, monitoring neutrophil count",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P013",
+    "firstName": "Fatima",
+    "lastName": "Al-Rashid",
+    "age": 33,
+    "gender": "Female",
+    "email": "fatima.alrashid@email.com",
+    "phone": "+1 (555) 335-4466",
+    "status": "recovering",
+    "condition": "Preeclampsia (Postpartum)",
+    "doctor": "Dr. Carmen Delgado",
+    "department": "OB/GYN",
+    "admissionDate": "2026-03-16",
+    "lastVisit": "2026-03-23",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "84", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "148/94", "unit": "mmHg", "trend": "down" },
+      { "label": "Urine Protein", "value": "1.8", "unit": "g/24h", "trend": "down" },
+      { "label": "Platelet Count", "value": "165", "unit": "K/µL", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-16",
+        "description": "Emergency C-section at 36 weeks due to severe preeclampsia",
+        "doctor": "Dr. Carmen Delgado",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-18",
+        "description": "Started labetalol for postpartum hypertension management",
+        "doctor": "Dr. Carmen Delgado",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-23",
+        "description": "Blood pressure trending down, proteinuria improving",
+        "doctor": "Dr. Carmen Delgado",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P014",
+    "firstName": "Kwame",
+    "lastName": "Mensah",
+    "age": 47,
+    "gender": "Male",
+    "email": "kwame.mensah@email.com",
+    "phone": "+1 (555) 446-5577",
+    "status": "stable",
+    "condition": "Chronic Kidney Disease Stage 3",
+    "doctor": "Dr. James O'Brien",
+    "department": "Nephrology",
+    "admissionDate": "2026-02-05",
+    "lastVisit": "2026-03-19",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "74", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "136/86", "unit": "mmHg", "trend": "down" },
+      { "label": "Creatinine", "value": "2.1", "unit": "mg/dL", "trend": "stable" },
+      { "label": "GFR", "value": "42", "unit": "mL/min", "trend": "stable" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-05",
+        "description": "CKD stage 3 confirmed, initiated renal diet plan",
+        "doctor": "Dr. James O'Brien",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-28",
+        "description": "Started ACE inhibitor for renoprotection",
+        "doctor": "Dr. James O'Brien",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-19",
+        "description": "Renal panel stable, GFR holding at 42 mL/min",
+        "doctor": "Dr. James O'Brien",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P015",
+    "firstName": "Mei",
+    "lastName": "Zhang",
+    "age": 55,
+    "gender": "Female",
+    "email": "mei.zhang@email.com",
+    "phone": "+1 (555) 557-6688",
+    "status": "recovering",
+    "condition": "Ulcerative Colitis Flare",
+    "doctor": "Dr. Antonio Bianchi",
+    "department": "Gastroenterology",
+    "admissionDate": "2026-03-08",
+    "lastVisit": "2026-03-22",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "82", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "110/70", "unit": "mmHg", "trend": "stable" },
+      { "label": "CRP", "value": "3.4", "unit": "mg/dL", "trend": "down" },
+      { "label": "Hemoglobin", "value": "10.8", "unit": "g/dL", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-08",
+        "description": "Admitted with severe UC flare, bloody diarrhea 10x/day",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-10",
+        "description": "Started IV methylprednisolone and mesalamine enemas",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Colonoscopy shows mucosal healing, transitioning to oral steroids",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "procedure"
+      }
+    ]
+  },
+  {
+    "id": "P016",
+    "firstName": "Alejandro",
+    "lastName": "Moreno",
+    "age": 38,
+    "gender": "Male",
+    "email": "alejandro.moreno@email.com",
+    "phone": "+1 (555) 668-7799",
+    "status": "stable",
+    "condition": "HIV Management",
+    "doctor": "Dr. Natasha Volkov",
+    "department": "Infectious Disease",
+    "admissionDate": "2026-01-28",
+    "lastVisit": "2026-03-18",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "70", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "122/78", "unit": "mmHg", "trend": "stable" },
+      { "label": "CD4 Count", "value": "580", "unit": "cells/µL", "trend": "up" },
+      { "label": "Viral Load", "value": "<20", "unit": "copies/mL", "trend": "stable" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-01-28",
+        "description": "Annual HIV follow-up, adherence confirmed on ART",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-20",
+        "description": "Viral load undetectable, CD4 count improving",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "lab"
+      },
+      {
+        "date": "2026-03-18",
+        "description": "Continued bictegravir/emtricitabine/TAF regimen, lipid panel normal",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "medication"
+      }
+    ]
+  },
+  {
+    "id": "P017",
+    "firstName": "Olga",
+    "lastName": "Petrov",
+    "age": 82,
+    "gender": "Female",
+    "email": "olga.petrov@email.com",
+    "phone": "+1 (555) 779-8800",
+    "status": "critical",
+    "condition": "Acute Kidney Injury",
+    "doctor": "Dr. James O'Brien",
+    "department": "Nephrology",
+    "admissionDate": "2026-03-20",
+    "lastVisit": "2026-03-25",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "96", "unit": "bpm", "trend": "up" },
+      { "label": "Blood Pressure", "value": "98/60", "unit": "mmHg", "trend": "down" },
+      { "label": "Creatinine", "value": "4.8", "unit": "mg/dL", "trend": "up" },
+      { "label": "Urine Output", "value": "0.3", "unit": "mL/kg/hr", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-20",
+        "description": "Admitted with oliguric AKI secondary to dehydration and NSAID use",
+        "doctor": "Dr. James O'Brien",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-21",
+        "description": "Aggressive IV fluid resuscitation, discontinued nephrotoxic agents",
+        "doctor": "Dr. James O'Brien",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-25",
+        "description": "Creatinine still rising, nephrology evaluating need for dialysis",
+        "doctor": "Dr. James O'Brien",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P018",
+    "firstName": "Raj",
+    "lastName": "Patel",
+    "age": 44,
+    "gender": "Male",
+    "email": "raj.patel@email.com",
+    "phone": "+1 (555) 880-9911",
+    "status": "stable",
+    "condition": "Severe Psoriasis",
+    "doctor": "Dr. Priya Sharma",
+    "department": "Dermatology",
+    "admissionDate": "2026-02-14",
+    "lastVisit": "2026-03-21",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "72", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "126/80", "unit": "mmHg", "trend": "stable" },
+      { "label": "PASI Score", "value": "8.2", "unit": "pts", "trend": "down" },
+      { "label": "CRP", "value": "0.9", "unit": "mg/dL", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-14",
+        "description": "Severe plaque psoriasis covering 25% BSA, PASI 18",
+        "doctor": "Dr. Priya Sharma",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-21",
+        "description": "Initiated secukinumab biologic therapy after TB screening negative",
+        "doctor": "Dr. Priya Sharma",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-21",
+        "description": "PASI reduced to 8.2, significant skin clearance noted",
+        "doctor": "Dr. Priya Sharma",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P019",
+    "firstName": "Amara",
+    "lastName": "Diallo",
+    "age": 26,
+    "gender": "Female",
+    "email": "amara.diallo@email.com",
+    "phone": "+1 (555) 991-0022",
+    "status": "discharged",
+    "condition": "Sickle Cell Crisis",
+    "doctor": "Dr. Lisa Wang",
+    "department": "Hematology",
+    "admissionDate": "2026-03-02",
+    "lastVisit": "2026-03-12",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "76", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "114/72", "unit": "mmHg", "trend": "stable" },
+      { "label": "Hemoglobin", "value": "9.4", "unit": "g/dL", "trend": "up" },
+      { "label": "Pain Level", "value": "2", "unit": "/10", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-02",
+        "description": "Vaso-occlusive crisis with severe bilateral leg pain",
+        "doctor": "Dr. Lisa Wang",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-04",
+        "description": "IV fluids, PCA morphine, exchange transfusion performed",
+        "doctor": "Dr. Lisa Wang",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-12",
+        "description": "Pain resolved, discharged on hydroxyurea maintenance",
+        "doctor": "Dr. Lisa Wang",
+        "type": "medication"
+      }
+    ]
+  },
+  {
+    "id": "P020",
+    "firstName": "Dmitri",
+    "lastName": "Kozlov",
+    "age": 63,
+    "gender": "Male",
+    "email": "dmitri.kozlov@email.com",
+    "phone": "+1 (555) 102-1133",
+    "status": "recovering",
+    "condition": "Liver Cirrhosis (Alcoholic)",
+    "doctor": "Dr. Antonio Bianchi",
+    "department": "Gastroenterology",
+    "admissionDate": "2026-03-10",
+    "lastVisit": "2026-03-24",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "86", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "104/66", "unit": "mmHg", "trend": "stable" },
+      { "label": "Albumin", "value": "2.8", "unit": "g/dL", "trend": "up" },
+      { "label": "INR", "value": "1.6", "unit": "", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-10",
+        "description": "Admitted with ascites and hepatic encephalopathy, Child-Pugh B",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-13",
+        "description": "Paracentesis removed 4L ascitic fluid, started lactulose and rifaximin",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-24",
+        "description": "Mental status improving, albumin rising, referred for transplant evaluation",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P021",
+    "firstName": "Priya",
+    "lastName": "Nair",
+    "age": 37,
+    "gender": "Female",
+    "email": "priya.nair@email.com",
+    "phone": "+1 (555) 213-2244",
+    "status": "stable",
+    "condition": "Rheumatoid Arthritis",
+    "doctor": "Dr. Priya Sharma",
+    "department": "Rheumatology",
+    "admissionDate": "2026-02-18",
+    "lastVisit": "2026-03-22",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "74", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "120/76", "unit": "mmHg", "trend": "stable" },
+      { "label": "ESR", "value": "22", "unit": "mm/hr", "trend": "down" },
+      { "label": "RF Titer", "value": "64", "unit": "IU/mL", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-18",
+        "description": "RA flare with symmetric polyarthritis, RF and anti-CCP positive",
+        "doctor": "Dr. Priya Sharma",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-01",
+        "description": "Started methotrexate 15mg weekly with folic acid supplementation",
+        "doctor": "Dr. Priya Sharma",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Joint swelling reduced, ESR trending down, liver enzymes normal",
+        "doctor": "Dr. Priya Sharma",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P022",
+    "firstName": "Carlos",
+    "lastName": "Rivera",
+    "age": 56,
+    "gender": "Male",
+    "email": "carlos.rivera@email.com",
+    "phone": "+1 (555) 324-3355",
+    "status": "critical",
+    "condition": "Acute Pancreatitis",
+    "doctor": "Dr. Antonio Bianchi",
+    "department": "Gastroenterology",
+    "admissionDate": "2026-03-21",
+    "lastVisit": "2026-03-25",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "104", "unit": "bpm", "trend": "up" },
+      { "label": "Blood Pressure", "value": "100/62", "unit": "mmHg", "trend": "down" },
+      { "label": "Lipase", "value": "1840", "unit": "U/L", "trend": "down" },
+      { "label": "Temperature", "value": "38.6", "unit": "°C", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-21",
+        "description": "Admitted with severe epigastric pain, lipase 3200, gallstone pancreatitis",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "NPO with aggressive IV hydration, PCA for pain management",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-25",
+        "description": "CT abdomen shows peripancreatic fluid, lipase trending down to 1840",
+        "doctor": "Dr. Antonio Bianchi",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P023",
+    "firstName": "Yuki",
+    "lastName": "Nakamura",
+    "age": 22,
+    "gender": "Female",
+    "email": "yuki.nakamura@email.com",
+    "phone": "+1 (555) 435-4466",
+    "status": "stable",
+    "condition": "Type 1 Diabetes (New Onset)",
+    "doctor": "Dr. Emily Rodriguez",
+    "department": "Endocrinology",
+    "admissionDate": "2026-03-01",
+    "lastVisit": "2026-03-20",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "76", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "112/70", "unit": "mmHg", "trend": "stable" },
+      { "label": "Blood Sugar", "value": "156", "unit": "mg/dL", "trend": "down" },
+      { "label": "HbA1c", "value": "8.9", "unit": "%", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-01",
+        "description": "DKA presentation, diagnosed T1DM with positive GAD65 antibodies",
+        "doctor": "Dr. Emily Rodriguez",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-05",
+        "description": "Insulin pump therapy initiated, carb counting education",
+        "doctor": "Dr. Emily Rodriguez",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-20",
+        "description": "CGM data shows time-in-range 62%, adjusting basal rates",
+        "doctor": "Dr. Emily Rodriguez",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P024",
+    "firstName": "Obi",
+    "lastName": "Eze",
+    "age": 69,
+    "gender": "Male",
+    "email": "obi.eze@email.com",
+    "phone": "+1 (555) 546-5577",
+    "status": "recovering",
+    "condition": "Prostate Cancer (Post-Prostatectomy)",
+    "doctor": "Dr. Natasha Volkov",
+    "department": "Oncology",
+    "admissionDate": "2026-03-12",
+    "lastVisit": "2026-03-24",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "72", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "132/82", "unit": "mmHg", "trend": "stable" },
+      { "label": "PSA", "value": "0.04", "unit": "ng/mL", "trend": "down" },
+      { "label": "Hemoglobin", "value": "12.1", "unit": "g/dL", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-12",
+        "description": "Robot-assisted radical prostatectomy for Gleason 7 prostate cancer",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-15",
+        "description": "Post-op day 3, catheter removed, ambulating independently",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-24",
+        "description": "PSA near undetectable at 0.04, pathology margins negative",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P025",
+    "firstName": "Sofia",
+    "lastName": "Papadopoulos",
+    "age": 48,
+    "gender": "Female",
+    "email": "sofia.papadopoulos@email.com",
+    "phone": "+1 (555) 657-6688",
+    "status": "stable",
+    "condition": "Multiple Sclerosis (Relapsing-Remitting)",
+    "doctor": "Dr. Alan Foster",
+    "department": "Neurology",
+    "admissionDate": "2026-02-08",
+    "lastVisit": "2026-03-19",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "68", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "118/74", "unit": "mmHg", "trend": "stable" },
+      { "label": "EDSS Score", "value": "2.5", "unit": "pts", "trend": "stable" },
+      { "label": "WBC Count", "value": "6.8", "unit": "K/µL", "trend": "stable" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-08",
+        "description": "Relapse with optic neuritis, MRI shows new enhancing lesion",
+        "doctor": "Dr. Alan Foster",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-12",
+        "description": "3-day IV methylprednisolone pulse therapy completed",
+        "doctor": "Dr. Alan Foster",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-19",
+        "description": "Visual acuity recovered, continued on ocrelizumab infusions",
+        "doctor": "Dr. Alan Foster",
+        "type": "medication"
+      }
+    ]
+  },
+  {
+    "id": "P026",
+    "firstName": "Hassan",
+    "lastName": "Ibrahim",
+    "age": 75,
+    "gender": "Male",
+    "email": "hassan.ibrahim@email.com",
+    "phone": "+1 (555) 768-7799",
+    "status": "critical",
+    "condition": "Sepsis (Urinary Source)",
+    "doctor": "Dr. Rachel Adams",
+    "department": "Infectious Disease",
+    "admissionDate": "2026-03-22",
+    "lastVisit": "2026-03-25",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "112", "unit": "bpm", "trend": "up" },
+      { "label": "Blood Pressure", "value": "88/52", "unit": "mmHg", "trend": "down" },
+      { "label": "Temperature", "value": "39.8", "unit": "°C", "trend": "up" },
+      { "label": "Lactate", "value": "3.8", "unit": "mmol/L", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-22",
+        "description": "Admitted with urosepsis, blood cultures drawn, SOFA score 8",
+        "doctor": "Dr. Rachel Adams",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-23",
+        "description": "Started meropenem and vasopressors, Foley catheter placed",
+        "doctor": "Dr. Rachel Adams",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-25",
+        "description": "Blood cultures growing E. coli, lactate still elevated at 3.8",
+        "doctor": "Dr. Rachel Adams",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P027",
+    "firstName": "Ingrid",
+    "lastName": "Johansson",
+    "age": 31,
+    "gender": "Female",
+    "email": "ingrid.johansson@email.com",
+    "phone": "+1 (555) 879-8800",
+    "status": "discharged",
+    "condition": "Ectopic Pregnancy (Resolved)",
+    "doctor": "Dr. Carmen Delgado",
+    "department": "OB/GYN",
+    "admissionDate": "2026-02-25",
+    "lastVisit": "2026-03-15",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "72", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "116/74", "unit": "mmHg", "trend": "stable" },
+      { "label": "HCG Level", "value": "12", "unit": "mIU/mL", "trend": "down" },
+      { "label": "Hemoglobin", "value": "11.8", "unit": "g/dL", "trend": "up" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-25",
+        "description": "Right tubal ectopic pregnancy confirmed on ultrasound, HCG 4800",
+        "doctor": "Dr. Carmen Delgado",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-26",
+        "description": "Laparoscopic right salpingectomy performed successfully",
+        "doctor": "Dr. Carmen Delgado",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-15",
+        "description": "HCG down to 12, surgical site healed, cleared for normal activity",
+        "doctor": "Dr. Carmen Delgado",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P028",
+    "firstName": "Tariq",
+    "lastName": "Khan",
+    "age": 85,
+    "gender": "Male",
+    "email": "tariq.khan@email.com",
+    "phone": "+1 (555) 980-9911",
+    "status": "stable",
+    "condition": "Atrial Fibrillation",
+    "doctor": "Dr. Lisa Wang",
+    "department": "Cardiology",
+    "admissionDate": "2026-02-12",
+    "lastVisit": "2026-03-23",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "78", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "138/82", "unit": "mmHg", "trend": "stable" },
+      { "label": "INR", "value": "2.4", "unit": "", "trend": "stable" },
+      { "label": "BNP", "value": "180", "unit": "pg/mL", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-02-12",
+        "description": "Persistent AFib with rapid ventricular response, rate 142",
+        "doctor": "Dr. Lisa Wang",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-02-15",
+        "description": "Rate controlled with metoprolol, started apixaban anticoagulation",
+        "doctor": "Dr. Lisa Wang",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-23",
+        "description": "Rate well-controlled, INR therapeutic, echocardiogram stable",
+        "doctor": "Dr. Lisa Wang",
+        "type": "lab"
+      }
+    ]
+  },
+  {
+    "id": "P029",
+    "firstName": "Linh",
+    "lastName": "Nguyen",
+    "age": 42,
+    "gender": "Female",
+    "email": "linh.nguyen@email.com",
+    "phone": "+1 (555) 091-0022",
+    "status": "recovering",
+    "condition": "Breast Cancer (Post-Mastectomy)",
+    "doctor": "Dr. Natasha Volkov",
+    "department": "Oncology",
+    "admissionDate": "2026-03-04",
+    "lastVisit": "2026-03-22",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "74", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "120/76", "unit": "mmHg", "trend": "stable" },
+      { "label": "WBC Count", "value": "5.4", "unit": "K/µL", "trend": "stable" },
+      { "label": "Pain Level", "value": "3", "unit": "/10", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-04",
+        "description": "Left modified radical mastectomy for stage IIA invasive ductal carcinoma",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "procedure"
+      },
+      {
+        "date": "2026-03-10",
+        "description": "Pathology: 2.3cm tumor, 1/12 sentinel nodes positive, ER+/PR+/HER2-",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "lab"
+      },
+      {
+        "date": "2026-03-22",
+        "description": "Surgical wound healing well, oncotype testing sent, discussing adjuvant plan",
+        "doctor": "Dr. Natasha Volkov",
+        "type": "diagnosis"
+      }
+    ]
+  },
+  {
+    "id": "P030",
+    "firstName": "Samuel",
+    "lastName": "Abebe",
+    "age": 50,
+    "gender": "Male",
+    "email": "samuel.abebe@email.com",
+    "phone": "+1 (555) 102-1144",
+    "status": "discharged",
+    "condition": "Cellulitis (Lower Extremity)",
+    "doctor": "Dr. Rachel Adams",
+    "department": "Infectious Disease",
+    "admissionDate": "2026-03-06",
+    "lastVisit": "2026-03-16",
+    "avatar": null,
+    "vitals": [
+      { "label": "Heart Rate", "value": "70", "unit": "bpm", "trend": "stable" },
+      { "label": "Blood Pressure", "value": "124/78", "unit": "mmHg", "trend": "stable" },
+      { "label": "Temperature", "value": "36.9", "unit": "°C", "trend": "stable" },
+      { "label": "WBC Count", "value": "7.2", "unit": "K/µL", "trend": "down" }
+    ],
+    "medicalHistory": [
+      {
+        "date": "2026-03-06",
+        "description": "Admitted with left leg cellulitis, erythema and swelling to mid-thigh",
+        "doctor": "Dr. Rachel Adams",
+        "type": "diagnosis"
+      },
+      {
+        "date": "2026-03-08",
+        "description": "IV vancomycin and piperacillin-tazobactam, wound cultures MRSA positive",
+        "doctor": "Dr. Rachel Adams",
+        "type": "medication"
+      },
+      {
+        "date": "2026-03-16",
+        "description": "Erythema fully resolved, discharged on oral TMP-SMX for 7 days",
+        "doctor": "Dr. Rachel Adams",
+        "type": "medication"
+      }
+    ]
+  }
+]

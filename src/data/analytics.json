@@ -1,0 +1,31 @@
+{
+  "visitTrends": [
+    { "month": "Oct", "visits": 320, "admissions": 45 },
+    { "month": "Nov", "visits": 380, "admissions": 52 },
+    { "month": "Dec", "visits": 290, "admissions": 38 },
+    { "month": "Jan", "visits": 410, "admissions": 58 },
+    { "month": "Feb", "visits": 370, "admissions": 48 },
+    { "month": "Mar", "visits": 450, "admissions": 62 }
+  ],
+  "departmentDistribution": [
+    { "department": "Cardiology", "count": 48, "fill": "var(--chart-1)" },
+    { "department": "Pulmonology", "count": 35, "fill": "var(--chart-2)" },
+    { "department": "Orthopedics", "count": 42, "fill": "var(--chart-3)" },
+    { "department": "Neurology", "count": 28, "fill": "var(--chart-4)" },
+    { "department": "Endocrinology", "count": 31, "fill": "var(--chart-5)" },
+    { "department": "Psychiatry", "count": 22, "fill": "var(--color-primary)" },
+    { "department": "General Surgery", "count": 38, "fill": "var(--color-muted-foreground)" }
+  ],
+  "statusBreakdown": [
+    { "status": "Stable", "count": 142, "fill": "var(--chart-1)" },
+    { "status": "Recovering", "count": 58, "fill": "var(--chart-2)" },
+    { "status": "Critical", "count": 18, "fill": "var(--chart-3)" },
+    { "status": "Discharged", "count": 30, "fill": "var(--chart-4)" }
+  ],
+  "summary": {
+    "totalPatients": 248,
+    "avgStayDays": 5.3,
+    "satisfactionRate": 92,
+    "readmissionRate": 4.2
+  }
+}

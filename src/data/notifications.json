@@ -1,0 +1,89 @@
+[
+  {
+    "id": "N001",
+    "title": "Critical Alert",
+    "message": "Sarah Johnson's oxygen saturation has dropped below 92%",
+    "type": "alert",
+    "time": "5 min ago",
+    "read": false,
+    "patientId": "P001"
+  },
+  {
+    "id": "N002",
+    "title": "Medication Update",
+    "message": "Robert Brown's IV diuretics dosage has been adjusted",
+    "type": "warning",
+    "time": "15 min ago",
+    "read": false,
+    "patientId": "P004"
+  },
+  {
+    "id": "N003",
+    "title": "Discharge Ready",
+    "message": "Michael Thompson cleared for discharge tomorrow",
+    "type": "success",
+    "time": "1 hour ago",
+    "read": true,
+    "patientId": "P006"
+  },
+  {
+    "id": "N004",
+    "title": "Lab Results",
+    "message": "James Williams HbA1c results are ready for review",
+    "type": "info",
+    "time": "2 hours ago",
+    "read": true,
+    "patientId": "P002"
+  },
+  {
+    "id": "N005",
+    "title": "Therapy Milestone",
+    "message": "Maria Garcia reached 90-degree knee flexion target",
+    "type": "success",
+    "time": "3 hours ago",
+    "read": true,
+    "patientId": "P003"
+  },
+  {
+    "id": "N006",
+    "title": "Shift Handoff Reminder",
+    "message": "Evening shift handoff begins in 30 minutes — please finalize patient notes",
+    "type": "info",
+    "time": "30 min ago",
+    "read": true
+  },
+  {
+    "id": "N007",
+    "title": "New Patient Admission",
+    "message": "A new patient has been admitted to Ward B with acute chest pain",
+    "type": "warning",
+    "time": "4 hours ago",
+    "read": false,
+    "patientId": "P011"
+  },
+  {
+    "id": "N008",
+    "title": "Prescription Renewal Needed",
+    "message": "Daniel Rodriguez's blood pressure medication expires in 3 days — renewal required",
+    "type": "info",
+    "time": "6 hours ago",
+    "read": true,
+    "patientId": "P009"
+  },
+  {
+    "id": "N009",
+    "title": "Bed Availability Update",
+    "message": "ICU bed count updated: 4 beds now available following morning discharges",
+    "type": "success",
+    "time": "Yesterday",
+    "read": true
+  },
+  {
+    "id": "N010",
+    "title": "Equipment Maintenance Scheduled",
+    "message": "Portable ventilator unit #7 scheduled for maintenance on Thursday at 10 AM",
+    "type": "info",
+    "time": "Yesterday",
+    "read": true
+  }
+]

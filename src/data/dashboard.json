@@ -1,0 +1,174 @@
+{
+  "stats": [
+    {
+      "label": "Total Patients",
+      "value": 248,
+      "change": 12,
+      "changeType": "increase",
+      "icon": "Users"
+    },
+    {
+      "label": "Critical Patients",
+      "value": 18,
+      "change": 3,
+      "changeType": "increase",
+      "icon": "AlertTriangle"
+    },
+    {
+      "label": "Today's Appointments",
+      "value": 42,
+      "change": 5,
+      "changeType": "increase",
+      "icon": "Calendar"
+    },
+    {
+      "label": "Discharged Today",
+      "value": 8,
+      "change": 2,
+      "changeType": "decrease",
+      "icon": "UserCheck"
+    }
+  ],
+  "recentActivity": [
+    {
+      "id": "A001",
+      "patient": "Sarah Johnson",
+      "action": "Vitals updated - oxygen saturation dropped to 91%",
+      "time": "5 min ago",
+      "type": "alert"
+    },
+    {
+      "id": "A002",
+      "patient": "Robert Brown",
+      "action": "New medication prescribed: IV Furosemide",
+      "time": "15 min ago",
+      "type": "update"
+    },
+    {
+      "id": "A003",
+      "patient": "Michael Thompson",
+      "action": "Post-surgery check completed, recovering well",
+      "time": "32 min ago",
+      "type": "update"
+    },
+    {
+      "id": "A004",
+      "patient": "David Anderson",
+      "action": "Discharged with follow-up scheduled",
+      "time": "1 hour ago",
+      "type": "discharge"
+    },
+    {
+      "id": "A005",
+      "patient": "William Taylor",
+      "action": "Admitted for stroke rehabilitation",
+      "time": "2 hours ago",
+      "type": "admission"
+    },
+    {
+      "id": "A006",
+      "patient": "Emily Davis",
+      "action": "Therapy session completed",
+      "time": "3 hours ago",
+      "type": "update"
+    },
+    {
+      "id": "A007",
+      "patient": "Maria Garcia",
+      "action": "Physical therapy milestone reached",
+      "time": "4 hours ago",
+      "type": "update"
+    },
+    {
+      "id": "A008",
+      "patient": "Jennifer Lee",
+      "action": "Inhaler dosage reduced",
+      "time": "5 hours ago",
+      "type": "update"
+    },
+    {
+      "id": "A009",
+      "patient": "James Williams",
+      "action": "Lab results ready for review",
+      "time": "6 hours ago",
+      "type": "update"
+    },
+    {
+      "id": "A010",
+      "patient": "Daniel Rodriguez",
+      "action": "Discharged with follow-up scheduled",
+      "time": "7 hours ago",
+      "type": "discharge"
+    },
+    {
+      "id": "A011",
+      "patient": "Patricia Moore",
+      "action": "Blood pressure spike detected — 185/110 mmHg",
+      "time": "8 hours ago",
+      "type": "alert"
+    },
+    {
+      "id": "A012",
+      "patient": "Thomas Clark",
+      "action": "Admitted for pneumonia treatment",
+      "time": "9 hours ago",
+      "type": "admission"
+    },
+    {
+      "id": "A013",
+      "patient": "Linda Martinez",
+      "action": "Post-operative wound dressing changed",
+      "time": "10 hours ago",
+      "type": "update"
+    },
+    {
+      "id": "A014",
+      "patient": "Kevin White",
+      "action": "Discharged after successful knee replacement recovery",
+      "time": "11 hours ago",
+      "type": "discharge"
+    },
+    {
+      "id": "A015",
+      "patient": "Nancy Harris",
+      "action": "Admitted for cardiac monitoring after fainting episode",
+      "time": "12 hours ago",
+      "type": "admission"
+    },
+    {
+      "id": "A016",
+      "patient": "Christopher Lewis",
+      "action": "Insulin dosage adjusted based on glucose trends",
+      "time": "14 hours ago",
+      "type": "update"
+    },
+    {
+      "id": "A017",
+      "patient": "Angela Walker",
+      "action": "Fever alert — temperature reached 39.2°C",
+      "time": "16 hours ago",
+      "type": "alert"
+    },
+    {
+      "id": "A018",
+      "patient": "Steven Hall",
+      "action": "Discharged with home care instructions for wound management",
+      "time": "18 hours ago",
+      "type": "discharge"
+    },
+    {
+      "id": "A019",
+      "patient": "Rebecca Young",
+      "action": "Admitted for emergency appendectomy",
+      "time": "Yesterday",
+      "type": "admission"
+    },
+    {
+      "id": "A020",
+      "patient": "George King",
+      "action": "CT scan results reviewed — no abnormalities found",
+      "time": "Yesterday",
+      "type": "update"
+    }
+  ]
+}
