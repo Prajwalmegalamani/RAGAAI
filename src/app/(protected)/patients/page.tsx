@@ -64,9 +64,9 @@ export default function PatientsPage() {
 
       {isLoading &&
         (view === "grid" ? (
-          <LoadingCards count={6} />
+          <LoadingCards count={PAGE_SIZE} />
         ) : (
-          <LoadingTable rows={6} />
+          <LoadingTable rows={PAGE_SIZE} />
         ))}
 
       {error && (
