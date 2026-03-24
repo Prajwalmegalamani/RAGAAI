@@ -28,5 +28,22 @@ export function useLogin() {
     }
   };
 
-  return { login, isPending };
+  const loginWithGoogle = async () => {
+    setIsPending(true);
+    setAuthError(null);
+    setAuthLoading(true);
+    try {
+      const user = await authService.loginWithGoogle();
+      setUser(user);
+      router.push(ROUTES.DASHBOARD);
+    } catch (error) {
+      const message =
+        error instanceof Error ? error.message : "Google sign-in failed. Please try again.";
+      setAuthError(message);
+    } finally {
+      setIsPending(false);
+    }
+  };
+
+  return { login, loginWithGoogle, isPending };
 }

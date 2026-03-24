@@ -1,5 +1,7 @@
 import {
   signInWithEmailAndPassword,
+  signInWithPopup,
+  GoogleAuthProvider,
   signOut,
   onAuthStateChanged,
   type User,
@@ -19,6 +21,12 @@ function mapFirebaseUser(user: User): AuthUser {
 export const authService = {
   async login(email: string, password: string): Promise<AuthUser> {
     const result = await signInWithEmailAndPassword(getFirebaseAuth(), email, password);
+    return mapFirebaseUser(result.user);
+  },
+
+  async loginWithGoogle(): Promise<AuthUser> {
+    const provider = new GoogleAuthProvider();
+    const result = await signInWithPopup(getFirebaseAuth(), provider);
     return mapFirebaseUser(result.user);
   },
 
